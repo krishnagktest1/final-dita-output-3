@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_add_send_for_signature_button_to_page_layout_dcbc8e">
+  <title>To add Send for Signature button to page layout</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Complete this action.<ph>From the App Launcher, find and open the<ph> Conga CLM<b><ph> </ph></b>app. <ph>You can perform the same action in Conga CPQ app as well. </ph></ph></ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click the <b>Adobe Sign<ph> Admin</ph></b> tab from the navigation bar. </ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b>Send for Signature Components</b>.</ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b><ph>Add to Account</ph></b>. </ph>
+        </cmd>
+        <info>
+          <note type="note">
+            <p>Note</p>
+            <note type="note">
+              <p>Page Layout customizations can be applied to Contacts, Contracts, Opportunities, and Leads or any custom object as well. Select the appropriate option.</p>
+            </note>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b>Page Layouts</b>.</ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click<b> <ph>Edit</ph></b> next to the Account Layout you want to customize.</ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b><ph>Buttons</ph></b> on the layout editor.</ph>
+        </cmd>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Drag and drop <b><ph>Send for Signature</ph></b> to the <b>Custom Buttons</b> section on the page layout below.</ph>
+          <ph> 
+<ph><fig><image href="../attachments/143887802/143887828.png" placement="inline"><alt></alt></image></fig></ph>
+ </ph>
+        </cmd>
+        <info/>
+        <info/>
+      </step>
+      <step>
+        <cmd>Complete this action.<ph>Click <b><ph>Save</ph></b>.</ph>
+        </cmd>
+        <info/>
+      </step>
+    </steps>
+  </taskbody>
+</task>
